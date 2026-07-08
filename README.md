@@ -1,6 +1,6 @@
 # Cookie Consent
 
-A simple cookie consent banner built with HTML, CSS, and JavaScript.
+A simple cookie consent banner built with HTML, CSS, and JavaScript for [roadmat.sh](https://roadmap.sh/projects/cookie-consent).
 
 ## How to Run
 
